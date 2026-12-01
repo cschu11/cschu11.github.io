@@ -5,14 +5,28 @@ project:
 website:
   title: "Charis Chu"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " " 
+        icon: house-door-fill # quarto icons have names you can use
       - courses.qmd
-      - href: additionalpages/hobbies.qmd
-        text: My Hobbies #change the title of Hobbies on the Nav Bar
+      - sidebar:hobbies
       - href: additionalpages/side-hustles.qmd
         text: Money Makers #change the title of side-hustles on the Nav Bar
+      
+  sidebar:
+      id: hobbies
+      title: "Hobbies"
+      background: light
+      style: "docked"
+      collapse-level: 2
+      contents: 
+        - additionalpages/hobbies.qmd
+        - additionalpages/side-hustles.qmd
+      
+      
 format:
   html:
     theme:

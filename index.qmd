@@ -15,7 +15,7 @@ I'm an MLIS Student at UBC!
 
 Here's my education:
 
-* BSc from Simon Fraser University (2026)
+* BSc in Data Science from Simon Fraser University (2026)
 
 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
