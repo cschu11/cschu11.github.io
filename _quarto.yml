@@ -3,12 +3,16 @@ project:
   output-dir: docs
 
 website:
-  title: "Welcome!"
+  title: "Charis Chu"
   navbar:
     left:
       - href: index.qmd
         text: Home
-
+      - courses.qmd
+      - href: additionalpages/hobbies.qmd
+        text: My Hobbies #change the title of Hobbies on the Nav Bar
+      - href: additionalpages/side-hustles.qmd
+        text: Money Makers #change the title of side-hustles on the Nav Bar
 format:
   html:
     theme:

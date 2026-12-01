@@ -1,8 +1,22 @@
 ---
-title: "professionalwebsite"
+title: "Charis Chu"
+about:
+  template: jolla
+  image: images/puff.JPG
+  links:
+  - icon: github
+    text: Github
+    href: https://github.com/cschu11
 ---
 
-This is a Quarto website.
+## Hi! 
+
+I'm an MLIS Student at UBC!
+
+Here's my education:
+
+* BSc from Simon Fraser University (2026)
+
 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
 
