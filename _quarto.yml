@@ -11,20 +11,23 @@ website:
       - href: index.qmd
         text: " " 
         icon: house-door-fill # quarto icons have names you can use (icons.getbootstrap.com)
-      - courses.qmd
-      - sidebar:hobbies
-      - href: additionalpages/side-hustles.qmd
-        text: Money Makers #change the title of side-hustles on the Nav Bar
+      - sidebar:library
+      - href: library/school.qmd
+      - href: library/work.qmd
+        #text: Work #change the title of work on the Nav Bar
+      - business.qmd
+      - about.qmd
+
       
   sidebar:
-      id: hobbies
-      title: "Hobbies"
+      id: library
+      title: "Library"
       background: light
       style: "docked"
       collapse-level: 2
       contents: 
-        - additionalpages/hobbies.qmd
-        - additionalpages/side-hustles.qmd
+        - library/school.qmd
+        - library/work.qmd
       
       
 format:
