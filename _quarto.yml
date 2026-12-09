@@ -10,7 +10,7 @@ website:
     left:
       - href: index.qmd
         text: " " 
-        icon: house-door-fill # quarto icons have names you can use
+        icon: house-door-fill # quarto icons have names you can use (icons.getbootstrap.com)
       - courses.qmd
       - sidebar:hobbies
       - href: additionalpages/side-hustles.qmd

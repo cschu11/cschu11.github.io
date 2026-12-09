@@ -2,7 +2,7 @@
 title: "Charis Chu"
 about:
   template: jolla
-  image: images/puff.JPG
+  image: images/puff.JPG #I'll change this someday
   links:
   - icon: github
     text: Github
