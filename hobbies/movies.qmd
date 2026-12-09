@@ -2,12 +2,33 @@
 title: "Movies"
 format: html
 ---
+## Movie Tracker
 
 I track and rate every old movie I watch, explore my table below:
 
-```{r, echo=FALSE}
+```{r, echo=FALSE, warning=FALSE, message=FALSE}
 library(DT)
 library(readxl)
-getwd()
-datatable(read_xlsx(here::here("data/Movies.xlsx")), filter = "top")
+library(dplyr)
+movies <- read_xlsx(here::here("data/Movies.xlsx"))
+movies <- movies %>% mutate(`Where to Watch` = as.factor(`Where to Watch`), 
+                            "Watched" = as.factor(Watched),
+                            "Studio" = as.factor(Studio),
+                            "Language" = as.factor(Language),
+                            "Series" = as.factor(Series))
+datatable(movies, filter = "top", width="200%",height="800px", options = list(
+    dom = 'lftpi', # Places pagination (p) before info (i)
+    initComplete = JS(
+      "function(settings, json) {",
+      "  $(this.api().table().container()).find('.dataTables_paginate').css('float', 'left');",
+      "  $(this.api().table().container()).find('.dataTables_info').css('float', 'right');",
+      "}"
+    )))
 ```
+
+## Movie Explorer
+
+I made this app in RShiny for an assignment in STAT 545B. It connects the dataset above with another one to explore classic movies some more.
+
+
+<iframe src="https://cschu11.shinyapps.io/movie_explorer/" width="100%" height="400px" style="border:none;"></iframe>

@@ -35,7 +35,27 @@
     "href": "hobbies/movies.html",
     "title": "Movies",
     "section": "",
-    "text": "I track and rate every old movie I watch, explore my table below:\n\n\nWarning: package 'DT' was built under R version 4.4.3\n\n\n[1] \"D:/2026-27/STAT 545/cschu11.github.io/hobbies\"",
+    "text": "I track and rate every old movie I watch, explore my table below:",
+    "crumbs": [
+      "Movies"
+    ]
+  },
+  {
+    "objectID": "hobbies/movies.html#movie-tracker",
+    "href": "hobbies/movies.html#movie-tracker",
+    "title": "Movies",
+    "section": "",
+    "text": "I track and rate every old movie I watch, explore my table below:",
+    "crumbs": [
+      "Movies"
+    ]
+  },
+  {
+    "objectID": "hobbies/movies.html#movie-explorer",
+    "href": "hobbies/movies.html#movie-explorer",
+    "title": "Movies",
+    "section": "Movie Explorer",
+    "text": "Movie Explorer\nI made this app in RShiny for an assignment in STAT 545B. It connects the dataset above with another one to explore classic movies some more.",
     "crumbs": [
       "Movies"
     ]
