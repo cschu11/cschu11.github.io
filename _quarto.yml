@@ -12,15 +12,17 @@ website:
         text: " " 
         icon: house-door-fill # quarto icons have names you can use (icons.getbootstrap.com)
       - sidebar:library
-      - href: library/school.qmd
-      - href: library/work.qmd
+      # - href: library/school.qmd
+      # - href: library/work.qmd
         #text: Work #change the title of work on the Nav Bar
-      - business.qmd
+      - href: business.qmd
+        text: "Data & Finance"
+      - sidebar:hobbies
       - about.qmd
 
       
   sidebar:
-      id: library
+    - id: library
       title: "Library"
       background: light
       style: "docked"
@@ -28,6 +30,18 @@ website:
       contents: 
         - library/school.qmd
         - library/work.qmd
+        
+ 
+    - id: hobbies
+      title: "Hobbies"
+      background: light
+      style: "docked"
+      collapse-level: 2
+      contents: 
+        - hobbies/piano.qmd
+        - hobbies/movies.qmd
+        - hobbies/whats-my-line.qmd
+        - hobbies/books-dvds.qmd
       
       
 format:
@@ -37,6 +51,7 @@ format:
       - brand
     css: styles.css
     toc: true
+    respect-user-color-scheme: true
 
 
 

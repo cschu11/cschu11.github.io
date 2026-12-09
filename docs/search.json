@@ -1,5 +1,15 @@
 [
   {
+    "objectID": "hobbies/whats-my-line.html",
+    "href": "hobbies/whats-my-line.html",
+    "title": "What’s My Line",
+    "section": "",
+    "text": "Talk about What’s My Line Analysis",
+    "crumbs": [
+      "What's My Line"
+    ]
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Charis Chu",
@@ -18,7 +28,17 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "I’m a first-year MLIS student at UBC. I currently work at the Vancouver Public Library, but I’m exploring opportunities in the finance sector and in data analytics as well. In my spare time, I play piano and watch very old movies. I love dance and the theatre, and am a regular attendee at Ballet BC and the Arts Club Theatre Company."
+  },
+  {
+    "objectID": "hobbies/movies.html",
+    "href": "hobbies/movies.html",
+    "title": "Movies",
+    "section": "",
+    "text": "I track and rate every old movie I watch, explore my table below:\n\n\nWarning: package 'DT' was built under R version 4.4.3\n\n\n[1] \"D:/2026-27/STAT 545/cschu11.github.io/hobbies\"",
+    "crumbs": [
+      "Movies"
+    ]
   },
   {
     "objectID": "library/school.html",

@@ -1,0 +1,13 @@
+---
+title: "Movies"
+format: html
+---
+
+I track and rate every old movie I watch, explore my table below:
+
+```{r, echo=FALSE}
+library(DT)
+library(readxl)
+getwd()
+datatable(read_xlsx(here::here("data/Movies.xlsx")), filter = "top")
+```

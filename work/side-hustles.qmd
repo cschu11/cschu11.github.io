@@ -1,5 +1,0 @@
----
-title: "Money Makers"
-format: html
----
-

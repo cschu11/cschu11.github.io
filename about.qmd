@@ -3,8 +3,4 @@ title: "About"
 format: html
 ---
 
-About this site
-
-```{r}
-1 + 1
-```
+I'm a first-year MLIS student at UBC. I currently work at the Vancouver Public Library, but I'm exploring opportunities in the finance sector and in data analytics as well. In my spare time, I play piano and watch very old movies. I love dance and the theatre, and am a regular attendee at Ballet BC and the Arts Club Theatre Company.
