@@ -1,23 +1,33 @@
 [
   {
-    "objectID": "courses.html",
-    "href": "courses.html",
-    "title": "Courses",
-    "section": "",
-    "text": "Here are some courses I’ve taken at UBC:\n\nSTAT 545A\nSTAT 545B"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Charis Chu",
     "section": "",
-    "text": "I’m an MLIS Student at UBC!\nHere’s my education:\n\nBSc in Data Science from Simon Fraser University (2026)\n\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "I’m an MLIS Student at UBC!\nHere’s my education:\n\nBSc in Data Science from Simon Fraser University (2026)\nMLIS from University of British Columbia (Expected 2028)"
   },
   {
     "objectID": "index.html#hi",
     "href": "index.html#hi",
     "title": "Charis Chu",
     "section": "",
-    "text": "I’m an MLIS Student at UBC!\nHere’s my education:\n\nBSc in Data Science from Simon Fraser University (2026)\n\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "I’m an MLIS Student at UBC!\nHere’s my education:\n\nBSc in Data Science from Simon Fraser University (2026)\nMLIS from University of British Columbia (Expected 2028)"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "library/school.html",
+    "href": "library/school.html",
+    "title": "Library School",
+    "section": "",
+    "text": "Here are some courses I’ve taken at UBC:\n\nSTAT 545A\nSTAT 545B",
+    "crumbs": [
+      "Library School"
+    ]
   }
 ]
