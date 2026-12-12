@@ -4,3 +4,4 @@ format: html
 image: https://collectionapi.metmuseum.org/api/collection/v1/iiif/459193/1510704/main-image
 ---
 
+I created a dashboard using Power BI to explore the items in the Met's collection and where they came from. 

@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Charis Chu"
+  favicon: images/puff.JPG
   navbar:
     background: primary
     search: true
@@ -19,6 +20,10 @@ website:
         text: "Data"
       - sidebar:hobbies
       - about.qmd
+    right:
+      - href: "https://github.com/cschu11"
+        text: "GitHub"
+        icon: github
 
       
   sidebar:
