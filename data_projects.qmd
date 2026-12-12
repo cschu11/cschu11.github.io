@@ -1,0 +1,13 @@
+---
+title: "Data Projects"
+format: html
+listing:
+  contents: 
+    - "hobbies/movies.qmd"
+    - "hobbies/whats-my-line.qmd"
+    - "collingwood.qmd"
+    - "metdata.qmd"
+  type: grid
+---
+
+## Here are some of the projects I've been working on!

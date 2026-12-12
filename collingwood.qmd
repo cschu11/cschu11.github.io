@@ -1,0 +1,10 @@
+---
+title: "Collingwood Neighbourhood House Data Project"
+format: html
+---
+
+## Volunteering and Data at Collingwood
+
+I've been volunteering at Collingwood Neighbourhood House in various capacities since 2021, doing back office work and helping at events for the Seniors team. Recently, they've expressed a wish to be more intentional and rigorous with their data collection, analysis, and reporting. 
+
+Governments and other funders require more specific reporting every year. Currently, CNH tracks minimal data, and data collection varies spectacularly across departments. I'm working with the Director of Finance and HR to standardize and streamline data collection across all departments, and helping the organization to use its data effectively. 
