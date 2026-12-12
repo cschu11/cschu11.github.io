@@ -1,6 +1,7 @@
 ---
 title: "Movies"
 format: html
+image: loretta_young.png 
 ---
 ## Movie Tracker
 

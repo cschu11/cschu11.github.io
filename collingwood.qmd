@@ -1,6 +1,7 @@
 ---
 title: "Collingwood Neighbourhood House Data Project"
 format: html
+image: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5ZJXk-IePOU26t9nM30JuQS7gtHBlRePBtODrpETesA&s=10
 ---
 
 ## Volunteering and Data at Collingwood

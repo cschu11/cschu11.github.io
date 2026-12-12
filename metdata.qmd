@@ -1,5 +1,6 @@
 ---
 title: "Met Open Data Project"
 format: html
+image: https://collectionapi.metmuseum.org/api/collection/v1/iiif/459193/1510704/main-image
 ---
 
