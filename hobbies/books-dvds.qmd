@@ -5,7 +5,7 @@ format: html
 
 ## LibraryThing 
 
-I have organized all my books using [LibraryThing] (https://www.librarything.com/catalog/kkchu). The collections generally correspond to shelf locations, and all the covers match my books exactly. This way, I can tell which edition I have and compare it to one I might have found in a bookstore. The statistician in me really enjoys the graphs and other insights LibraryThing provides for my collection. I created my LibraryThing before I began my MLIS degree, and am now having thoughts about a reorganization. 
+I have organized all my books using [LibraryThing](https://www.librarything.com/catalog/kkchu). The collections generally correspond to shelf locations, and all the covers match my books exactly. This way, I can tell which edition I have and compare it to one I might have found in a bookstore. The statistician in me really enjoys the graphs and other insights LibraryThing provides for my collection. I created my LibraryThing before I began my MLIS degree, and am now having thoughts about a reorganization. 
 
 
 ## Libib

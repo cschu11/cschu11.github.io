@@ -4,4 +4,4 @@ format: html
 image: https://upload.wikimedia.org/wikipedia/commons/c/ce/What%27s_My_Line_1965.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled
 ---
 
-What's My Line is a game show that ran from 1950-1967. Most episodes are available to watch on [Youtube] (https://www.youtube.com/channel/UChPE75Fvvl1HmdAsO7Nzb8w), and as I watch them I collect information on the panel, their positions, the guests, and how the round went. 
+What's My Line is a game show that ran from 1950-1967. Most episodes are available to watch on [Youtube](https://www.youtube.com/channel/UChPE75Fvvl1HmdAsO7Nzb8w), and as I watch them I collect information on the panel, their positions, the guests, and how the round went. 
