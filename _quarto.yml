@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Charis Chu"
-  favicon: images/puff.JPG
+  favicon: images/book.png
   navbar:
     background: primary
     search: true
@@ -17,7 +17,7 @@ website:
       # - href: library/work.qmd
         #text: Work #change the title of work on the Nav Bar
       - href: data_projects.qmd
-        text: "Data"
+        text: "Data Projects"
       - sidebar:hobbies
       - about.qmd
     right:
